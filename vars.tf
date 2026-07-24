@@ -8,10 +8,10 @@ variable "AWS_REGION" {
     default = "ap-southeast-1"
 }
 variable "amazon_AMI" {
-    default = "ami-0543dbdaf4e114be7"
+    default = "ami-00692a4a7597dc5fd"
 }
 variable "amazon_instance_type" {
-    default = "t2.micro"
+    default = "t3.micro"
 }
 variable "kp" {
     default = "singapore-linux-keypair-2026"
